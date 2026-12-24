@@ -2,7 +2,7 @@
 // CONFIG
 // ============================================================
 // Point this at wherever your FastAPI app is running.
-const API_BASE_URL = "https://nyc-airbnb-room-type-predictor.onrender.com";
+const API_BASE_URL = "https://house-price-predictor-1-pxl0.onrender.com";
 const PREDICT_ENDPOINT = `${API_BASE_URL}/predict`;
 const HEALTH_ENDPOINT = `${API_BASE_URL}/`;
 
