@@ -2,7 +2,7 @@
 
 An end-to-end Machine Learning application that predicts the room type of an Airbnb listing in New York City using property characteristics, pricing, geographical location, and booking activity.
 
-🌐 **Live Demo:** [House Price Predictor](https://house-price-predictor-sia.netlify.app/)
+🌐 **Live Demo:** https://nyc-room-type-predictor-sia.netlify.app/
 
 ---
 
